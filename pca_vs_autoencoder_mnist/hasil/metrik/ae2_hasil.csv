@@ -1,0 +1,2 @@
+metode,arsitektur,latent_dim,mse,waktu_detik,compression_ratio
+AutoEncoder,784-128-32-128-784,32,0.00917654,50.39093637466431,24.5

@@ -1,0 +1,2 @@
+metode,arsitektur,latent_dim,mse,waktu_detik,compression_ratio
+PCA,784 -> 32,32,0.016828224062919617,0.7477011680603027,24.5
